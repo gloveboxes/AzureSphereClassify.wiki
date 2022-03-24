@@ -29,7 +29,7 @@ If you have an Avnet Starter Kit Rev 2 board then follow these instructions.
 
 ## Configure network and security settings
 
-You need the configuration information saved when you completed the [List your IoT Central network endpoints](./02-Create-an-Azure-IoT-Central-app.md#list-your-iot-central-network-endpoints) 
+You need the configuration information saved when you completed the [List your IoT Central network endpoints](./02-Create-an-Azure-IoT-Central-app#list-your-iot-central-network-endpoints).
 
 1. Open the **app_manifest.json** file.
 1. Update the **CmdArgs** property with your IoT Central **ID Scope**.
