@@ -1,6 +1,6 @@
 # Create an Azure Logic App
 
-This exercise assumes you have access to an Azure subscription. If not, you can create a [free trail Azure subscription](https://azure.microsoft.com/free/). If you are a student, you can create a [free trial student Azure subscription](https://azure.microsoft.com/free/students/), no credit carr required.
+This exercise assumes you have access to an Azure subscription. If not, you can create a [free trial Azure subscription](https://azure.microsoft.com/free/). If you are a student, you can create a [free trial student Azure subscription](https://azure.microsoft.com/free/students/), no credit card is required.
 
 1. Sign in to the [Azure web portal](portal.azure.com).
 1. From the **Search resources, services, and docs** textbox, search for **logic apps**.
@@ -23,6 +23,8 @@ Azure will now deploy your Logic App, this will take about 1 minute.
 1. Select **Create**.
 1. Select the newly created **PredictiveMaintenance** workflow.
 1. Select **Get started**, this will start the workflow designer.
+
+---
 
 ## Design a workflow
 
@@ -48,6 +50,8 @@ Azure will now deploy your Logic App, this will take about 1 minute.
 
 1. Select **Save**
 
+---
+
 ## Save the HTTP POST URL
 
 The HTTP POST URL is generated when you save the workflow.
@@ -55,6 +59,10 @@ The HTTP POST URL is generated when you save the workflow.
 1. Copy and paste the generated somewhere safe as you will need it when you connect IoT Central to the Logic app.
 
     ![The image shows the generated HTTP POST URL ](media/logic_app_http_post_url.png)
+
+---
+
+## Create a post to Microsoft Teams operation
 
 1. From the workflow designer, select **+** to add a new action.
 1. Select **Add an action**.
@@ -67,7 +75,7 @@ The HTTP POST URL is generated when you save the workflow.
 1. Select **Microsoft Teams**.
 1. From the list of **Actions**, select **Post message in chat or channel**.
 1. Sign in to create a connection to Microsoft Teams.
-1. When the Microsoft Teams connection has been created, select **Channel** from the **Post in** dropdown list.
+1. When the Microsoft Teams connection has been created, select **Channel** from the **Post in** selection.
 1. Select the **Predictive Maintenance** team from the **Team** selection.
 1. Select **General** from the **Channel** selection.
 1. Paste the following text into **Add message**. This adds message text as well as dynamic content
@@ -88,4 +96,5 @@ The HTTP POST URL is generated when you save the workflow.
     Contact number: @{triggerBody()?['enrichments']?['ContactNumber']}
     Location: @{triggerBody()?['enrichments']?['DeviceLocation']}
     ```
+
 1. Select **Save**, to save the workflow.

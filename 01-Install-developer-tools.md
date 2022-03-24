@@ -1,4 +1,4 @@
-Install the following software on your computer.
+# Install Azure Sphere developer tools
 
 ## Troubleshooting
 
@@ -6,11 +6,15 @@ Install the following software on your computer.
 2. The **TAP-Windows Adapter V9** installed with VPN clients, including the OpenVPN client is not compatible with the **TAP-Windows Adapter V9** required and installed by the Azure Sphere SDK. You will need to uninstall the VPN client and reinstall the Azure Sphere SDK for Visual Studio.
 3. Windows Users. If running the IoT Central ShowIoTCentralConfig command fails with a missing library message then delete the folder from ShowIoTCentralConfig from AppData\\Local\\Temp\\.net.
 
-## Developer tools installation overview
+---
+
+## Introduction
 
 Follow the [Windows](#windows-users) or [Ubuntu](#ubuntu-users) Quickstarts linked below to install the developer tools required to build and deploy the *Predictive Maintenance*.
 
-### Windows users
+---
+
+## Windows users
 
 Azure Sphere development is supported on Windows 10 and 11.
 
@@ -35,6 +39,8 @@ Install [Git for Windows](https://git-scm.com/downloads?azure-portal=true).
 
 1. Download the [GNU Arm Embedded Toolchain](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads?azure-portal=true) for Windows.
 2. Install the GNU Arm Embedded Toolchain
+
+---
 
 ## Ubuntu users
 
@@ -84,6 +90,8 @@ Install the GNU Arm Embedded Toolchain for Linux
     sudo apt-get install libncurses5
     ```
 
+---
+
 ## Recommended Visual Studio Code Extension
 
 The Peacock extension allows you to change the color of your Visual Studio Code workspace. The Peacock extension is useful when you have multiple instances of Visual Studio Code open debugging code on high-level and real-time cores.
@@ -93,6 +101,8 @@ The Peacock extension allows you to change the color of your Visual Studio Code 
    1. Search for Peacock
    1. Click Install
    1. Click Reload, if required
+
+---
 
 ## Delete existing applications on Azure Sphere
 
@@ -108,6 +118,8 @@ The Peacock extension allows you to change the color of your Visual Studio Code 
    azsphere device restart
    ```
 
+---
+
 ## Enable high-level core development
 
 1. From the Windows **PowerShell command-line** or Linux **Terminal**, run the following command to enable high-level app development on the device.
@@ -115,6 +127,8 @@ The Peacock extension allows you to change the color of your Visual Studio Code 
    ```
    azsphere device enable-development
    ```
+
+---
 
 ## Enable real-time core development
 

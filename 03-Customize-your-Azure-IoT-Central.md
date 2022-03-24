@@ -6,6 +6,8 @@ Customize your IoT Central app to display the predictive maintenance properties 
 
 1. Go to [Azure IoT Central](https://azure.microsoft.com/services/iot-central?azure-portal=true).
 
+---
+
 ## Create a device template
 
 1. From the left pane, select **Device templates**.
@@ -15,6 +17,8 @@ Customize your IoT Central app to display the predictive maintenance properties 
 1. Name your device template **Predictive Maintenance**.
 1. Select **Next:review**.
 1. Select **Create**.
+
+---
 
 ## Create a model
 
@@ -36,6 +40,8 @@ Customize your IoT Central app to display the predictive maintenance properties 
     | Startup Utc | StartupUtc | Property | string |
 
 1. Select **Save**.
+
+---
 
 ## Create cloud properties
 
@@ -61,6 +67,8 @@ Cloud properties are used to provide additional *metadata* about a device.
     ![The image shows all the added cloud properties](media/iot_central_add_cloud_properties.png)
 
 1. Select **Save**.
+
+---
 
 ## Add a property view
 
@@ -99,15 +107,3 @@ The completed properties form should look like the following screenshot.
 To publish the template to the Azure IoT Central application, select the **Publish** button.
 
 ![The image shows how to select publish](media/iot-central-template-publish.png)
-
-<!-- :::image type="content" source="../media/iot-central-template-publish.png" alt-text="Screenshot of the pane for customizing an interface, with the Publish button."::: -->
-
-<!-- ## View your Altair emulator device
-
-1. On the left pane, select **Devices**, select the **Climate monitor** template and then select your device.
-
-1. To explore the device views, select the various tabs.
-
-    ![The image shows the IoT Central device tab](media/iot-central-device-tabs.png)
-
-    :::image type="content" source="../media/iot-central-device-tabs.png" alt-text="Screenshot that highlights the available tabs for customizing your device properties."::: -->

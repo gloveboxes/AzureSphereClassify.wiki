@@ -14,7 +14,7 @@ The Avnet Azure Sphere Start Kit will act as an HVAC system as it includes sever
 
 ![This image shows the predictive maintenance solution architecture](media/predictive_maintenance_solution_architecture.png)
 
-### solution architecture in detail
+### Solution architecture in detail
 
 1. The TinyML *movement classification* model runs on one of the Azure Sphere's real-time cores.
     * The TinyML model has been trained to classify movement from accelerometer. If movement is classified outside of the HVAC *normal* operating mode, then a predicted fault message is sent to the high-level *Predictive maintenance* custom app.
