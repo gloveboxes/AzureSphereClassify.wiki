@@ -135,11 +135,3 @@ The Peacock extension allows you to change the color of your Visual Studio Code 
    ```bash
    azsphere device enable-development -r
    ```
-
-## Clone the Azure Sphere predictive maintenance project
-
-> Clone the *Azure Sphere Predictive Maintenance* project to a directory close to the root directory on your computer. For example, **c:\GitHub**, or **~/**. The reason is that the Azure Sphere build process uses CMake which doesn't support long folder path names.
-
-```bash
-git clone --recurse-submodules https://github.com/gloveboxes/AzureSphereClassify
-```

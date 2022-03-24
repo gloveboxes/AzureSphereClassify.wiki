@@ -1,21 +1,35 @@
+# Deploy the predictive maintenance app to Azure Sphere
 
-## Select your Avnet starter board and CO2 sensor
+## Clone the predictive maintenance project
 
-The default board is the Avnet Starter Kit Rev 1, and the default sensor is the MikroE HVAC CO2 Click. If this is the board and sensor you're using, then skip to the next step.
+> Clone the *Azure Sphere Predictive Maintenance* project to a directory close to the root directory on your computer. For example, **c:\GitHub**, or **~/**. The reason is that the Azure Sphere build process uses CMake which doesn't support long folder path names.
 
-If you have an Avnet Starter Kit Rev 2 board or the Seeed Studio CO2 sensor, then follow these instructions.
+```bash
+git clone --recurse-submodules https://github.com/gloveboxes/AzureSphereClassify
+```
 
-1. Open the **azsphere_board.txt** file.
+## Open the high-level predictive maintenance app in Visual Studio Code
+
+1. Start Visual Studio Code
+1. From the Visual Studio Code main menu, select **File**, then select **Open folder**.
+1. Navigate to the **AzureSphereClassify** folder you cloned to your computer, then select **classifyHL**, and open.
+
+## Select your Avnet starter kit revision
+
+The default board is the Avnet Starter Kit Rev 1. If this is the board and sensor you're using, then skip to the next step.
+
+If you have an Avnet Starter Kit Rev 2 board then follow these instructions.
+
+1. Open the **CMakeLists.txt** file.
 1. Comment out the Avnet Rev 1 board with a **#**.
 1. Uncomment the Avnet Rev 2 board by removing the leading **#** character.
-1. Comment out the default CO2 sensor, and uncomment the Seeed Studio CO2 sensor.
 1. **Save** the changes.
-1. Press <kbd>Ctrl+Shift+P</kbd> to open the Visual Studio Code command palette.
-1. Type and select **CMake: Delete Cache and Reconfigure**.
 
 ---
 
 ## Configure network and security settings
+
+You need the configuration information saved when you completed the [List your IoT Central network endpoints](./02-Create-an-Azure-IoT-Central-app.md#list-your-iot-central-network-endpoints) 
 
 1. Open the **app_manifest.json** file.
 1. Update the **CmdArgs** property with your IoT Central **ID Scope**.
