@@ -2,6 +2,10 @@
 
 The complete *end-to-end* documentation is provided on this wiki. Refer to the *table of contents* found on the *right hand side* of this page.
 
+## Watch the 10 minute end-to-end demo
+
+[![](media/predictive_maintenace_youtube.png)](https://youtu.be/62XKxzRld28)
+
 ## Introduction
 
 The HVAC system was chosen for the scenario as they are familiar systems found in our homes and workplaces. An HVAC system is a Heating Ventilation, Air Conditioning Unit. Refer to the [Heating, ventilation, and air conditioning](https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning) wikipedia article for more information.
