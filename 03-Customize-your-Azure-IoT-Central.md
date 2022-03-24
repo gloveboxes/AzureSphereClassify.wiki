@@ -20,7 +20,7 @@ Customize your IoT Central app to display the predictive maintenance properties 
 
 ---
 
-## Create a model
+## Create a custom model
 
 1. Select **Custom model**
 1. Select **+ Add capability**.
