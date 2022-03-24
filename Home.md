@@ -4,7 +4,7 @@ The complete *end-to-end* documentation is provided on this wiki. Refer to the *
 
 ## Watch the 10 minute end-to-end demo
 
-[![](media/predictive_maintenace_youtube.png)](https://youtu.be/62XKxzRld28)
+[![The image is the youtube thumbnail for the intro video](media/predictive_maintenace_youtube.png)](https://youtu.be/62XKxzRld28)
 
 ## Introduction
 
@@ -25,7 +25,7 @@ The Avnet Azure Sphere Starter Kit will act as an HVAC monitoring system, it inc
     * The TinyML model was built using [Edge Impulse](https://www.edgeimpulse.com/) and exported to run ML inferences on the Azure Sphere device.
     * The MEMs (Micro Electro-Mechanical System) sensors built into the [Avnet Azure Sphere Starter Kit](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/ms-azure-sphere/) includes an accelerometer.
 
-    ![](media/AzureSphereKit.jpg)
+    ![The image shows the Avnet Azure Sphere device](media/AzureSphereKit.jpg)
 
 1. The HVAC *predictive maintenance classify* app runs on the high-level A7 core.
     * When the high-level custom app receives a *predicted fault* message from the real-time core TinyML model it will update the *predicted fault* property state in Iot Central.
