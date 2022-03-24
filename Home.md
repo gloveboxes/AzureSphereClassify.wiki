@@ -10,7 +10,7 @@ The complete *end-to-end* documentation is provided on this wiki. Refer to the *
 
 The HVAC system was chosen for the scenario as they are familiar systems found in our homes and workplaces. An HVAC system is a Heating Ventilation, Air Conditioning Unit. Refer to the [Heating, ventilation, and air conditioning](https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning) wikipedia article for more information.
 
-The Avnet Azure Sphere Start Kit will act as an HVAC system as it includes several useful sensors including an accelerometer that will be used to feed the TinyML predictive model to determine if the HVAC system requires maintenance.
+The Avnet Azure Sphere Starter Kit will act as an HVAC monitoring system, it includes several useful sensors including an accelerometer that will be used to feed a TinyML predictive maintenance model to determine if the HVAC system requires maintenance.
 
 ![HVAC System](https://upload.wikimedia.org/wikipedia/commons/9/90/Rooftop_Packaged_Units.JPG)
 
@@ -21,7 +21,7 @@ The Avnet Azure Sphere Start Kit will act as an HVAC system as it includes sever
 ### Solution architecture in detail
 
 1. The TinyML *movement classification* model runs on one of the Azure Sphere's real-time cores.
-    * The TinyML model has been trained to classify movement from accelerometer. If movement is classified outside of the HVAC *normal* operating mode, then a predicted fault message is sent to the high-level *Predictive maintenance* custom app.
+    * The TinyML model has been trained to classify movement from an accelerometer. If movement is classified outside of the HVAC normal operating mode, then a predicted fault message is sent to the Predictive maintenance custom app running on the high-level core.
     * The TinyML model was built using [Edge Impulse](https://www.edgeimpulse.com/) and exported to run ML inferences on the Azure Sphere device.
     * The MEMs (Micro Electro-Mechanical System) sensors built into the [Avnet Azure Sphere Starter Kit](https://www.avnet.com/wps/portal/us/products/avnet-boards/avnet-board-families/ms-azure-sphere/) includes an accelerometer.
 
