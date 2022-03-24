@@ -10,13 +10,15 @@ The Avnet Azure Sphere Start Kit will act as an HVAC system as it includes sever
 
 ![HVAC System](https://upload.wikimedia.org/wikipedia/commons/9/90/Rooftop_Packaged_Units.JPG)
 
-## IoT concepts covered
+## Predictive maintenance solution architecture
 
-We cover the following IoT concepts in this scenario:
+![This image shows the predictive maintenance solution architecture](media/predictive_maintenance_solution_architecture.png)
 
-1. Running a TinyML model on one of the Azure Sphere's real-time cores.
-    * If the HVAC system is not running *normally*, the predicted fault is sent to the custom app running on the high-level core.
-    * The TinyML model was built using [Edge Impulse](https://www.edgeimpulse.com/) and exported to run ML inferences on the Azure Sphere.
+### In detail
+
+1. The TinyML *movement classification* model runs on one of the Azure Sphere's real-time cores.
+    * The TinyML model has been trained to classify movement from accelerometer. If movement is classified outside of the HVAC *normal* operating mode, then a predicted fault message is sent to the high-level *Predictive maintenance* custom app.
+    * The TinyML model was built using [Edge Impulse](https://www.edgeimpulse.com/) and exported to run ML inferences on the Azure Sphere device.
     * The MEMs (Micro Electro-Mechanical System) sensors includes an accelerometer.
 
     ![](media/AzureSphereKit.jpg)
