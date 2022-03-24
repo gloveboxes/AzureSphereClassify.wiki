@@ -1,4 +1,4 @@
-# ML predictive maintenance for HVAC systems with Azure Sphere
+# Use Machine Learning and Azure Sphere for predictive maintenance
 
 The complete *end-to-end* documentation is provided on this wiki. Refer to the *table of contents* found on the *right hand side* of this page.
 
