@@ -124,6 +124,11 @@ The easiest way to deploy the real-time movement classification app is to deploy
 
 You can also deploy the real-time movement classification app to the Azure Sphere using Visual Studio.
 
+1. Copy the *AzureSphereRTCoreToolchainEdgeImpulse.cmake* found in the root of the *AzureSphereClassify* folder to the Azure Sphere SDK CMakeFiles folder.
+
+    - On Windows the Azure Sphere SDK CMakeFiles folder is located at *C:\Program Files (x86)\Microsoft Azure Sphere SDK\CMakeFiles*.
+    - On Ubuntu the Azure Sphere SDK CMakeFiles folder is located at */opt/azurespheresdk/CMakeFiles*.
+
 1. Open the **classifyRT** folder with Visual Studio Code.
 1. Type and select **CMake: Select Variant**, then select **Release**.
 1. Press <kbd>Ctrl+F5</kbd> to build and deploy the app to your Azure Sphere device.
