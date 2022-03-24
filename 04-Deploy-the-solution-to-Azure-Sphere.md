@@ -113,12 +113,34 @@ Start the app build deploy process.
 
 ## Deploy the real-time movement classification app
 
+The easiest way to deploy the real-time movement classification app is to deploy the prebuilt image package.
+
+1. From a command prompt, navigate to the *AzureSphereClassify* folder, then to the *image_packages* folder.
+1. Run the following command to sideload the real-time app.
+
+    ```bash
+    azsphere device sideload -p FreeRTOS_RTcore_I2C_Accelerometer.imagepackage
+    ```
+
+You can also deploy the real-time movement classification app to the Azure Sphere using Visual Studio.
+
+1. Open the **classifyRT** folder with Visual Studio Code.
+1. Type and select **CMake: Select Variant**, then select **Release**.
+1. Press <kbd>Ctrl+F5</kbd> to build and deploy the app to your Azure Sphere device.
+
+## Generate fault prediction data
+
+The predictive maintenance model was trained with the following gestures.
+
+1. Keeping the device horizontal, move the device side to side, this will generate an HVAC *rattle* prediction.
+1. Generate an HVAC motor *bearings* prediction by moving the device with a *wave* gesture.
+1. The model has also been trained with an HVAC *up and down*.
 
 ---
 
 ## View your device on the IoT Central Dashboard
 
-1. Switch back to the Azure IoT Central web portal.
+1. Switch back to the **Azure IoT Central** web portal.
 1. Select **Devices** from the IoT Central sidebar menu.
 1. Select the **predictive Maintenance** template.
 1. When your device enrolls into IoT Central, you may be prompted to **Refresh** the device list.
