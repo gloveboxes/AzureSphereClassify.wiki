@@ -54,46 +54,52 @@ You need the configuration information saved when you completed the [List your I
 
     ```json
     {
-      "SchemaVersion": 1,
-      "Name": "co2monitor",
-      "ComponentId": "25025d2c-66da-4448-bae1-ac26fcdd3627",
-      "EntryPoint": "/bin/app",
-      "CmdArgs": [ "--ScopeID", "0ne0099999D" ],
-      "Capabilities": {
-        "SystemEventNotifications": true,
-        "SoftwareUpdateDeferral": true,
-        "Gpio": [ "$AZURE_CONNECTED_LED", "$BUTTON_B" ],
-        "Pwm": [ "$PWM_CLICK_CONTROLLER", "$PWM_RGB_CONTROLLER" ],
-        "I2cMaster": [ "$I2C_ISU2" ],
-        "Adc": [ "$AVNET_MT3620_SK_ADC_CONTROLLER0" ],
+    "SchemaVersion": 1,
+    "Name": "classify_solution",
+    "ComponentId": "25025d2c-66da-4448-bae1-ac26fcdd3627",
+    "EntryPoint": "/bin/app",
+    "CmdArgs": [
+        "--ScopeID",
+        "0ne0099999D"
+    ],
+    "Capabilities": {
+        "Gpio": [
+        "$NETWORK_CONNECTED_LED",
+        "$LED2"
+        ],
+        "AllowedApplicationConnections": [
+        "6583cf17-d321-4d72-8283-0b7c5b56442b"
+        ],
         "AllowedConnections": [
-            "global.azure-devices-provisioning.net",
-            "iotc-9999bc-3305-99ba-885e-6573fc4cf701.azure-devices.net",
-            "iotc-789999fa-8306-4994-b70a-399c46501044.azure-devices.net",
-            "iotc-7a099966-a8c1-4f33-b803-bf29998713787.azure-devices.net",
-            "iotc-97299997-05ab-4988-8142-e299995acdb7.azure-devices.net",
-            "iotc-d099995-7fec-460c-b717-e99999bf4551.azure-devices.net",
-            "iotc-789999dd-3bf5-49d7-9e12-f6999991df8c.azure-devices.net",
-            "iotc-29999917-7344-49e4-9344-5e0cc9999d9b.azure-devices.net",
-            "iotc-99999e59-df2a-41d8-bacd-ebb9999143ab.azure-devices.net",
-            "iotc-c0a9999b-d256-4aaf-aa06-e90e999902b3.azure-devices.net",
-            "iotc-f9199991-ceb1-4f38-9f1c-13199992570e.azure-devices.net"
+        "global.azure-devices-provisioning.net",
+        "global.azure-devices-provisioning.net",
+        "iotc-9999bc-3305-99ba-885e-6573fc4cf701.azure-devices.net",
+        "iotc-789999fa-8306-4994-b70a-399c46501044.azure-devices.net",
+        "iotc-7a099966-a8c1-4f33-b803-bf29998713787.azure-devices.net",
+        "iotc-97299997-05ab-4988-8142-e299995acdb7.azure-devices.net",
+        "iotc-d099995-7fec-460c-b717-e99999bf4551.azure-devices.net",
+        "iotc-789999dd-3bf5-49d7-9e12-f6999991df8c.azure-devices.net",
+        "iotc-29999917-7344-49e4-9344-5e0cc9999d9b.azure-devices.net",
+        "iotc-99999e59-df2a-41d8-bacd-ebb9999143ab.azure-devices.net",
+        "iotc-c0a9999b-d256-4aaf-aa06-e90e999902b3.azure-devices.net",
+        "iotc-f9199991-ceb1-4f38-9f1c-13199992570e.azure-devices.net"
         ],
         "DeviceAuthentication": "9abc79eb-9999-43ce-9999-fa8888888894"
-      },
-      "ApplicationType": "Default"
+    },
+    "ApplicationType": "Default"
     }
+
     ```
 
 ---
 
-## Deploying the CO2 monitor to Azure Sphere
+## Deploying the predictive maintenance app to Azure Sphere
 
 Start the app build deploy process.
 
 1. Press <kbd>Ctrl+Shift+P</kbd> to open the Visual Studio Code command palette.
 1. Type and select **CMake: Select Variant**, then select **Debug**.
-1. Press <kbd>F5</kbd> to build, deploy, and attach the debugger to the CO2 monitor application now running the Azure Sphere device.
+1. Press <kbd>F5</kbd> to build, deploy, and attach the debugger to the application now running the Azure Sphere device.
 
 ### View debugger output
 
@@ -101,20 +107,12 @@ Start the app build deploy process.
 
     > Pro Tip. You can open the output window by using the Visual Studio Code <kbd>Ctrl+K Ctrl+H</kbd> shortcut or selecting the **Output** tab.
 
-1. You will see the device negotiating security, and then it will start sending telemetry to Azure IoT Central.
+1. You will see the device negotiating security with Azure IoT Central.
 
 ---
 
-## Expected device behavior
+## Deploy the real-time movement classification app
 
-![The image shows a photo in the Azure Sphere with the CO2 sensor and the click buzzer](media/avnet_status_leds.png)
-
-1. The yellow App LED will blink rapidly when the application starts.
-1. The App LED will blink on and off while the device connects to IoT Central.
-1. When connected to IoT Central, the App LED will flash briefly every 4 seconds.
-1. The User LED will most likely turn blue to indicate the recorded CO2 level is below the CO2 alert level.
-1. The User LED will turn red if the recorded CO2 level is higher than the CO2 alert level.
-1. The BUZZ click will emit a high-pitched sound if the recorded CO2 level is greater than the CO2 alert level. You can press button B to mute the buzzer.
 
 ---
 
@@ -122,9 +120,8 @@ Start the app build deploy process.
 
 1. Switch back to the Azure IoT Central web portal.
 1. Select **Devices** from the IoT Central sidebar menu.
-1. Select the **CO2 Monitor** template.
+1. Select the **predictive Maintenance** template.
 1. When your device enrolls into IoT Central, you may be prompted to **Refresh** the device list.
-1. Select your device, the device details page will open to display the device telemetry.
-1. Navigate the **About**, **Overview**, and **Raw data** tabs to familiarize yourself with IoT Central device view.
+1. Select your device, the device details page will open to display the device properties.
 
-    ![This image shows the About, Overview and Raw Data tabs](media/iot_central_view_device.png)
+![This image shows the About, Overview and Raw Data tabs](media/iot_central_view_device.png)
