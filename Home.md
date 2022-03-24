@@ -1,1 +1,39 @@
-Welcome to the AzureSphereClassify wiki!
+# ML predictive maintenance for HVAC systems with Azure Sphere
+
+The complete *end-to-end* documentation is provided on this wiki. Refer to the *table of contents* found on the *right hand side* of this page.
+
+## Introduction
+
+The HVAC system was chosen for the scenario as they are familiar systems found in our homes and workplaces. An HVAC system is a Heating Ventilation, Air Conditioning Unit. Refer to the [Heating, ventilation, and air conditioning](https://en.wikipedia.org/wiki/Heating,_ventilation,_and_air_conditioning) wikipedia article for more information.
+
+The Avnet Azure Sphere Start Kit will act as an HVAC system as it includes several useful sensors including an accelerometer that will be used to feed the TinyML predictive model to determine if the HVAC system requires maintenance.
+
+![HVAC System](https://upload.wikimedia.org/wikipedia/commons/9/90/Rooftop_Packaged_Units.JPG)
+
+## IoT concepts covered
+
+We cover the following IoT concepts in this scenario:
+
+1. Running a TinyML model on one of the Azure Sphere's real-time cores.
+    * If the HVAC system is not running *normally*, the predicted fault is sent to the custom app running on the high-level core.
+    * The TinyML model was built using [Edge Impulse](https://www.edgeimpulse.com/) and exported to run ML inferences on the Azure Sphere.
+    * The MEMs (Micro Electro-Mechanical System) sensors includes an accelerometer.
+
+    ![](media/AzureSphereKit.jpg)
+
+1. The HVAC *predictive maintenance classify* app runs on the high-level A7 core.
+    * When the high-level custom app receives a *predicted fault* message from the TinyML model it will update the *predicted fault* property state in Iot Central.
+1. IoT Central web portal
+    * An Azure IoT Central app is created to display the current *predictive maintenance* state of the HVAC system.
+    * The IoT Central app exports the *predicted fault* to an Azure Logic App.
+
+    ![This image shows the device template for predictive maintenance](media/iot_central_predictive_maintenance_app.png)
+1. Azure IoT Logic App
+    * The Azure Logic App listens out for HTTP requests from IoT Central.
+    * When a request is received, a workflow is started.
+    * The workflow posts a maintenance request to a Microsoft Teams channel.
+
+    ![This image shows the Azure Logic App workflow](media/logic_app_predictive_maintenance.png)
+1. Microsoft Teams
+    A *maintenance request* is posted in Microsoft Teams, including all the relevant information for a maintenance service request.
+    ![This image shows predictive maintenance request in Microsoft teams](media/microsoft_teams_predictive_maintenance_channel.png)
