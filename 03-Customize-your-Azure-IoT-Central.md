@@ -59,7 +59,7 @@ Cloud properties are used to provide additional *metadata* about a device.
 1. Repeat this process adding the following cloud properties.
 
     | Display name | Name | Schema |
-    |--------------|------|-----------------|--------|
+    |--------------|------|-----------------|
     | Contact Number | ContactNumber |  string |
     | Device Location | DeviceLocation | string |
     | Device description | DeviceDescription | string |
