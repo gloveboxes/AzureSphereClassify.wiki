@@ -12,7 +12,3 @@ Now it's time to test the end-to-end solution.
 1. Result, happy customer and efficient operations :)
 
 ![The image shows the maintenance message in Microsoft Teams](media/microsoft_teams_predictive_maintenance_channel.png)
-
----
-
-## FINISHED
