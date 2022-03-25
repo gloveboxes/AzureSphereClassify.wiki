@@ -34,9 +34,9 @@ The [Avnet Azure Sphere Starter Kit](https://www.avnet.com/wps/portal/us/product
     ![This image shows the device template for predictive maintenance](media/iot_central_predictive_maintenance_app.png)
 1. Azure IoT Logic App
     * The [Azure Logic App](https://docs.microsoft.com/azure/logic-apps/) workflow listens for HTTP requests from IoT Central.
-    * The workflow posts maintenance requests to a Microsoft Teams channel.
+    * The workflow posts maintenance requests to a Microsoft Teams channel. The maintenance request includes the predicted fault, HVAC location, and contact information.
 
     ![This image shows the Azure Logic App workflow](media/logic_app_predictive_maintenance.png)
-1. Microsoft Teams
-    A *maintenance request* is posted in [Microsoft Teams](https://www.microsoft.com/microsoft-teams), including all the relevant information for a maintenance service request.
+1. The maintenance request is tracked in [Microsoft Teams](https://www.microsoft.com/microsoft-teams).
+
     ![This image shows predictive maintenance request in Microsoft teams](media/microsoft_teams_predictive_maintenance_channel.png)
