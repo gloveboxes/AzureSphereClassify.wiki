@@ -122,7 +122,7 @@ The easiest way to deploy the real-time movement classification app is to deploy
     azsphere device sideload -p FreeRTOS_RTcore_I2C_Accelerometer.imagepackage
     ```
 
-You can also deploy the real-time movement classification app to the Azure Sphere using Visual Studio.
+You can also deploy the real-time movement classification app to the Azure Sphere using Visual Studio Code.
 
 1. Copy the *AzureSphereRTCoreToolchainEdgeImpulse.cmake* found in the root of the *AzureSphereClassify* folder to the Azure Sphere SDK CMakeFiles folder.
 
