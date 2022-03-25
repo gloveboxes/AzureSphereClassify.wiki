@@ -28,7 +28,7 @@ The [Avnet Azure Sphere Starter Kit](https://www.avnet.com/wps/portal/us/product
 1. The HVAC *predictive maintenance* app runs on the high-level A7 core.
     * The predictive maintenance app updates IoT Central when a fault is detected.
 1. IoT Central predictive maintenance app
-    * The [Azure IoT Central](https://azure.microsoft.com/services/iot-central/) app displays the current *predictive maintenance* state of the HVAC system.
+    * The [Azure IoT Central](https://azure.microsoft.com/services/iot-central/) app displays the current *predicted fault* state of the HVAC system.
     * The IoT Central app exports the *predicted fault* to an Azure Logic App.
 
     ![This image shows the device template for predictive maintenance](media/iot_central_predictive_maintenance_app.png)
