@@ -45,6 +45,8 @@ The first Azure Sphere certified MCU is the MediaTek MT3620 microcontroller unit
 
 ![This image shows the predictive maintenance solution architecture](media/predictive_maintenance_solution_architecture.png)
 
+![This images shows the solution architecture](media/solutuon_architecture.png)
+
 ### Solution architecture in detail
 
 1. The TinyML *movement classification* model runs on one of the Azure Sphere's real-time cores.
