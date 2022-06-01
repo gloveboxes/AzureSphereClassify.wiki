@@ -16,6 +16,31 @@ The [Avnet Azure Sphere Starter Kit](https://www.avnet.com/wps/portal/us/product
 
 ![The image shows the Avnet Azure Sphere device](media/AzureSphereKit.jpg)
 
+## Azure Sphere
+
+The traditional approach to IoT microcontroller development is that you are responsible for integrating and maintaining all the bits of a solution. This includes the communications stack, security, authentication, certificates, identity, encryption libraries, update processes, your solution and more. Not only are you a solution domain expert, but you are now responsible for tracking new and emerging security threats, mitigating, and updating to protect IoT devices.
+
+Azure Sphere is a unique highly secure IoT platform. You focus on your solution, Azure Sphere deals with security, identity, certificates, reporting, tracking emerging attack vectors, mitigating, updating the platform, and application distribution to protect your solutions, customers, and reputations.
+
+Azure Sphere consists of the following components:
+
+- **Azure Sphere–certified chips** from hardware partners include built-in Microsoft security technology to provide connectivity and a dependable hardware root of trust.
+- **Azure Sphere OS** adds layers of protection and ongoing security updates to create a trustworthy platform for new IoT experiences.
+- **Azure Sphere Security Service** brokers trust for device-to-cloud communication, detects threats, and renews device security.
+Together these components implement The Seven Properties of Highly Secure Devices .
+
+
+![The image shows the three pillars of Azure Sphere](media/azure_sphere.png)
+						
+## Azure Sphere MediaTek MT3620 MCU architecture
+
+The first Azure Sphere certified MCU is the MediaTek MT3620 microcontroller unit (MCU). This MCU which has three developer-accessible cores, a Cortex-A7 that runs a hardened Linux kernel, and two Cortex-M4 cores.
+
+- The Cortex-A7 core runs less timing-sensitive tasks such as setting up network connections, negotiating security, refreshing certificates, updating the device OS and applications. You can run a custom application on this core and send and receive messages to predefined network endpoints including cloud gateways such as Azure IoT Hub.
+- On the Cortex M4 cores you can run bare-metal code, or applications running on a real-time operating system such as Azure RTOS or FreeRTOS.
+
+![Azure Sphere MediaTek MT3620 MCU architecture](media/azure_sphere_architecture.png) 
+
 ## Predictive maintenance solution architecture
 
 ![This image shows the predictive maintenance solution architecture](media/predictive_maintenance_solution_architecture.png)
